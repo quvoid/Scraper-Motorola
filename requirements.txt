@@ -1,0 +1,14 @@
+# clean_scraper / webscrape.py (Firecrawl-style scrape, crawl, map, batch)
+curl_cffi>=0.6       # HTTP with a real Chrome TLS fingerprint
+beautifulsoup4>=4.12
+lxml>=5
+markdownify>=1.1
+trafilatura>=1.6     # only for --extractor article
+loguru>=0.7
+playwright>=1.40     # JS pages + screenshots; run: playwright install chromium
+pypdf>=4             # PDF URLs -> text
+# mention crawlers
+crawl4ai>=0.4        # after install run: crawl4ai-setup
+pandas>=2.0
+openpyxl>=3.1
+rich>=13

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+*.xlsx
+*.csv
+*.png
+*.html
+*.json
+*.md~
+data/
+output/
+.venv/
+venv/
